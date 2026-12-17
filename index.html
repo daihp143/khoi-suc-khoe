@@ -77,6 +77,25 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
     padding: 0;
     margin: 0;
   }
+  /* 2. Ảnh nằm trong luồng bình thường, không absolute nữa */
+  .hero-banner{
+    position: static;
+    display: block;
+    width: 100%;
+    height: auto;
+    z-index: auto;
+  }
+
+  /* 3. Kéo form lên sát banner, bỏ khoảng trống */
+  .hero-content,
+  .lead-form{
+    position: static;
+    margin: 0 16px;
+    transform: none;
+  }
+  .lead-form{
+    margin-top: -20px;   /* đè nhẹ lên mép dưới banner cho liền mạch */
+  }
 }
 .intro h2{font-size:26px;margin:0 0 8px;color:var(--primary)}
 .intro p{color:var(--muted);max-width:1080px; text-align:justify;}
