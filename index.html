@@ -58,7 +58,7 @@ header.top .wrap{display:flex;align-items:center;justify-content:space-between;h
 .lead-form .btn:disabled{opacity:.6;cursor:wait}
 .hp{position:absolute;left:-9999px;width:0;height:0;opacity:0}
 @media(max-width:1000px){.lead-form{grid-template-columns:repeat(3,minmax(0,1fr))}.lead-form .btn{grid-column:span 1}}
-@media(max-width:600px){.lead-form{grid-template-columns:1fr 1fr}.lead-form input[type="email"],.lead-form select,.lead-form .btn,.lead-form-status{grid-column:1/-1}}
+@media(max-width:600px){.lead-form{grid-template-columns:1fr 1fr}.lead-form input[name="phone"],.lead-form input[type="email"]{grid-column:auto}.lead-form select,.lead-form .btn,.lead-form-status{grid-column:1/-1}}
 .intro h2{font-size:26px;margin:0 0 8px;color:var(--primary)}
 .intro p{color:var(--muted);max-width:1080px; text-align:justify;}
 .chips{list-style:none;padding:0;margin:20px 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
